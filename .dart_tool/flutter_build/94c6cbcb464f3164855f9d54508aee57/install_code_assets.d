@@ -1,0 +1,1 @@
+ /Users/elisacostagli/Progetti/code/budoway_app/.dart_tool/flutter_build/94c6cbcb464f3164855f9d54508aee57/native_assets.json: 
